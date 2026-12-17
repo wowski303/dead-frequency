@@ -7,13 +7,14 @@ Idk, f-around and find out I guess...
 
 ## Requirements
 - Python 3.8 or newer
-- 
 ## Run
 ```bash
 git clone https://github.com/wowski303/dead-frequency.git
 cd dead-frequency
 python3 Dead-Freq.py
 ```
+
+- `I dunno how it works on winblows cause I don't use winblows`
 
 ## Features :
 1. You can save files now!!! (Saves as json)
